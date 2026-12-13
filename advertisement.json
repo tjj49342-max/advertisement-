@@ -1,0 +1,22 @@
+{
+  "advertisement_issue_number": 1,
+  "max_advertisements": 5,
+  "advertisements": [
+    {
+      "id": 1,
+      "image_url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1000&auto=format&fit=crop",
+      "enabled": true,
+      "has_link": true,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+    {
+      "id": 2,
+      "image_url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1000&auto=format&fit=crop",
+      "enabled": true,
+      "has_link": false,
+      "link_url": "",
+      "animation": true
+    }
+  ]
+}
