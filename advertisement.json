@@ -10,13 +10,33 @@
       "link_url": "https://example.com",
       "animation": true
     },
+    
     {
-      "id": 2,
-      "image_url": "",
+      "id": 1,
+      "image_url": "https://raw.githubusercontent.com/tjj49342-max/advertisement-/refs/heads/main/ads-2.jpg",
       "enabled": true,
-      "has_link": false,
-      "link_url": "",
+      "has_link": true,
+      "link_url": "https://example.com",
       "animation": true
-    }
+    },
+
+    {
+      "id": 1,
+      "image_url": "https://raw.githubusercontent.com/tjj49342-max/advertisement-/refs/heads/main/ads-3.jpg",
+      "enabled": true,
+      "has_link": true,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+    {
+      "id": 1,
+      "image_url": "https://raw.githubusercontent.com/tjj49342-max/advertisement-/refs/heads/main/ads-4.jpg",
+      "enabled": true,
+      "has_link": true,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+
+    
   ]
 }
